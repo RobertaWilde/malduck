@@ -3,6 +3,26 @@
 # See the file 'docs/LICENSE.txt' for copying permission.
 
 from .bits import align, align_down, rol, ror
+from .clustering import (
+    Clusterer,
+    ClusterResult,
+    DecryptRoutine,
+    FamilyCluster,
+    FamilyClusterer,
+    FamilyExplanation,
+    FamilyRow,
+    FamilyTable,
+    FeatureVector,
+    SampleRecord,
+    StabilityReport,
+    build_feature_vector,
+    cluster_configs,
+    cluster_extract_manager,
+    cluster_samples,
+    explain_result,
+    features_from_config,
+    validate_family_stability,
+)
 from .compression import aplib, gzip, lznt1
 from .crypto import (
     aes,
@@ -119,6 +139,25 @@ __all__ = [
     "ror",
     "align",
     "align_down",
+    # clustering
+    "FeatureVector",
+    "DecryptRoutine",
+    "SampleRecord",
+    "FamilyTable",
+    "FamilyRow",
+    "FamilyClusterer",
+    "FamilyCluster",
+    "ClusterResult",
+    "Clusterer",
+    "StabilityReport",
+    "FamilyExplanation",
+    "cluster_samples",
+    "cluster_configs",
+    "cluster_extract_manager",
+    "build_feature_vector",
+    "features_from_config",
+    "validate_family_stability",
+    "explain_result",
     # compression
     "aplib",
     "gzip",

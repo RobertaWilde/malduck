@@ -26,6 +26,7 @@ and more powerful.
    :caption: Extraction tools:
 
    extractor
+   clustering
    procmem
    disasm
    pe

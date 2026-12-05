@@ -221,6 +221,25 @@ class ExtractManager:
         """
         return [config for family, config in self.configs.items()]
 
+    def cluster_families(self, threshold: float = 0.75, **kwargs: Any):
+        """
+        Clusters the collected configs by behavioral features (configuration
+        structure and decryption routines) instead of hashes.
+
+        This is a compatibility bridge to
+        :func:`malduck.clustering.cluster_configs`; each collected extractor
+        family config becomes one clustering input. For per-sample clustering,
+        feed the per-file config dictionaries to ``cluster_configs`` as files
+        are pushed.
+
+        :param threshold: Inclusive similarity cutoff.
+        :return: :class:`malduck.clustering.ClusterResult` with the
+            sample-feature-vector-family-similarity table and stability report.
+        """
+        from ..clustering import cluster_configs
+
+        return cluster_configs(self.config, threshold=threshold, **kwargs)
+
 
 class ExtractionContext:
     """

@@ -18,6 +18,7 @@ Malduck provides many improvements resulting from CERT.pl codebase, making scrip
 - Fixed integer types (like Uint64) and bitwise utilities
 - String operations (chunks, padding, packing/unpacking etc)
 - Hashing algorithms (CRC32, MD5, SHA1, SHA256)
+- Behavioral family clustering (configuration structure + decryption routine features, similarity thresholds, result explanations and post-clustering stability checks)
 
 ## Usage examples
 

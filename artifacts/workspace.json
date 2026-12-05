@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid68147",
+  "B": "/home/dev/feedback/uid68147",
+  "sha": "5b698b11a31fde88ecaa72b9ab549482d5241429",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "CERT-Polska",
+    "repo": "malduck",
+    "sha": "5b698b11a31fde88ecaa72b9ab549482d5241429"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "malduck",
+    "cloneUrl": "https://github.com/RobertaWilde/malduck.git"
+  },
+  "at": "2026-12-05T01:09:15.126Z"
+}
